@@ -19,20 +19,16 @@ timeline: switch
 themes:
   - name: Political Behavior and Preferences
     color: '#0b4f6c'
-    papers: ["corruption-trust","education-turnout"]
+    papers: ["corruption-trust","education-turnout","migrant-integration"]
   - name: Political Economy of Development
     color: '#c2563f'
-    papers: ["taiping","covid-bureaucracy","japan-procurement"]
+    papers: ["taiping","covid-bureaucracy","japan-procurement","cultural-revolution"]
   - name: Labor and Household Economics
     color: '#5f8a3a'
-    papers: ["civil-service","strategic-divorce","migrant-integration","cultural-revolution"]
+    papers: ["civil-service","strategic-divorce"]
 
 # Links added where the connection is more specific than the papers’ shared vocabulary.
 add:
-  - ["corruption-trust","civil-service","Two consequences of China’s anti-corruption campaign: public trust and entry into government jobs"]
-  - ["civil-service","covid-bureaucracy","Who enters government and how officials’ expertise shapes public policy"]
-  - ["cultural-revolution","education-turnout","How education and early-life conditions influence occupational and political choices"]
-  - ["taiping","japan-procurement","How historical conflicts reshaped local economies through different channels"]
-  - ["migrant-integration","japan-procurement","How policy and demand shocks affect worker mobility and collective outcomes"]
+  - ["corruption-trust","civil-service","Anti-corruption programs shape who trust and want to be part of the government."]
 
 ignore_words: [china, chinese, evidence, effects, study, find, paper]
