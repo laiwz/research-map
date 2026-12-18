@@ -29,6 +29,8 @@ themes:
 
 # Links added where the connection is more specific than the papers’ shared vocabulary.
 add:
-  - ["corruption-trust","civil-service","Anti-corruption programs shape who trust and want to be part of the government."]
+  - ["corruption-trust","civil-service","Two effects of China’s anticorruption campaign: public trust and applications for government jobs."]
+  - ["corruption-trust","covid-bureaucracy","Two dimensions of government performance in China: public trust and the effectiveness of the pandemic response."]
+  - ["civil-service","covid-bureaucracy","Who enters government and how officials’ professional expertise shapes the pandemic response."]
 
 ignore_words: [china, chinese, evidence, effects, study, find, paper]
