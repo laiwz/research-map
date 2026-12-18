@@ -25,6 +25,9 @@
     }
 
     var T = D.themes, R = 8, NS = "http://www.w3.org/2000/svg", cur = {};
+    var themeColor = function (color) {
+      return "color-mix(in srgb, " + color + ", white var(--rmap-theme-tint, 0%))";
+    };
     var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
     var safeUrl = function (u) {  // only web, mail and same-site addresses
       if (!u) return "";
@@ -130,7 +133,7 @@
       } else if (A.tall) {
         T.forEach(function (t, i) {
           if (i) el("line", { x1: A.left + i * A.colw, x2: A.left + i * A.colw, y1: 4, y2: Ht - 4 }, axis);
-          var e = el("text", { x: A.left + (i + .5) * A.colw, y: 16 + A.off[i], style: "fill:" + t.color + ";font-size:" + A.fs + "px", class: "rmap-lane rmap-lane-top" }, axis);
+          var e = el("text", { x: A.left + (i + .5) * A.colw, y: 16 + A.off[i], style: "fill:" + themeColor(t.color) + ";font-size:" + A.fs + "px", class: "rmap-lane rmap-lane-top" }, axis);
           A.names[i].forEach(function (s, j) { el("tspan", { x: A.left + (i + .5) * A.colw, dy: j ? Math.round(A.fs * 1.2) : 0 }, e).textContent = s; });
         });
         el("line", { x1: 4, x2: W - 4, y1: A.top - 6, y2: A.top - 6 }, axis);
@@ -142,7 +145,7 @@
         var xOf = function (y) { return A.y1 > A.y0 ? A.left + (y - A.y0) / span * (W - A.left - A.right) : (A.left + W - A.right) / 2; };
         T.forEach(function (t, i) {
           el("line", { x1: 8, x2: W - 8, y1: A.top + i * A.lane, y2: A.top + i * A.lane }, axis);
-          el("text", { x: A.left - 30, y: A.top + (i + .5) * A.lane + 8, style: "fill:" + t.color, class: "rmap-lane" }, axis).textContent = t.name;
+          el("text", { x: A.left - 30, y: A.top + (i + .5) * A.lane + 8, style: "fill:" + themeColor(t.color), class: "rmap-lane" }, axis).textContent = t.name;
         });
         el("line", { x1: 8, x2: W - 8, y1: A.top + T.length * A.lane, y2: A.top + T.length * A.lane }, axis);
         for (var y = A.y0; y <= A.y1; y++) if (y === A.y1 || (y - A.y0) % every === 0 && A.y1 - y >= every) el("text", { x: xOf(y), y: Ht - 18, class: "rmap-year" }, axis).textContent = y;
@@ -180,7 +183,7 @@
       };
       var haloEl = [];
       (L.halos || []).forEach(function (h, k) {
-        var c = haloEl[k] = el("circle", { class: "rmap-halo", cx: h.x, cy: h.y, r: h.r, style: "fill:" + T[k].color + ";stroke:" + T[k].color }, haloG);
+        var c = haloEl[k] = el("circle", { class: "rmap-halo", cx: h.x, cy: h.y, r: h.r, style: "fill:" + themeColor(T[k].color) + ";stroke:" + themeColor(T[k].color) }, haloG);
         el("title", {}, c).textContent = T[k].name + ": " + count[k] + (count[k] === 1 ? " paper" : " papers");
         c.addEventListener("click", function (ev) {
           ev.stopPropagation();
@@ -215,7 +218,7 @@
         var wd = Math.max.apply(null, lines.map(function (s) { return s.length; })) * size * 0.56;
         var lo = an === "start" ? 6 : an === "end" ? wd + 6 : wd / 2 + 6, hi = an === "start" ? W - wd - 6 : an === "end" ? W - 6 : W - wd / 2 - 6;
         var x = Math.min(Math.max(lb.x, lo), hi);
-        var e = el("text", { class: "rmap-label", x: x, y: lb.y, style: "fill:" + t.color }, labelG);
+        var e = el("text", { class: "rmap-label", x: x, y: lb.y, style: "fill:" + themeColor(t.color) }, labelG);
         e.style.fontSize = size + "px";
         e.style.textAnchor = an;
         lines.forEach(function (s, i) { el("tspan", { x: x, dy: i ? size * 1.15 : 0 }, e).textContent = s; });
@@ -225,10 +228,10 @@
 
       var pinned = null, links = [];
       P.forEach(function (p, i) {
-        var c = T[p.theme].color;
+        var c = themeColor(T[p.theme].color);
         var g = el("g", { class: "rmap-node", transform: "translate(" + p.x + "," + p.y + ")", tabindex: 0, role: "button",
                           "aria-label": p.f.t + (p.f.y ? " (" + p.f.y + ")" : "") }, nodeG);
-        el("circle", { r: R, style: "fill:" + (p.f.w ? "#fff" : c) + ";stroke:" + c }, g);  // inline, so the host page's CSS cannot recolor it
+        el("circle", { r: R, style: "fill:" + (p.f.w ? "var(--rmap-paper, #fff)" : c) + ";stroke:" + c }, g);  // inline, so the host page's CSS cannot recolor it
         // hover: the title at once; the card only on a click or tap
         g.addEventListener("mouseenter", function () { if (!fromTouch() && !grip) enter(i); });
         g.addEventListener("mouseleave", function () { if (!fromTouch() && !grip) leave(); });
@@ -474,7 +477,7 @@
         var g = G[i], p = P[i];
         if (!g || !svg.classList.contains("rmap-time")) return;
         // an arc that bows over the dots between the two years (to the left of them on the tall timeline)
-        var c = T[p.theme].color, x = p.tm[0], y = p.tm[1];
+        var c = themeColor(T[p.theme].color), x = p.tm[0], y = p.tm[1];
         var bow = Math.min(0.22 * Math.hypot(x - g[0], y - g[1]) + 8, A.tall ? 0.45 * A.colw : 0.45 * A.lane);
         var d = "M" + g[0] + "," + g[1] + " Q" + (A.tall ? Math.min(g[0], x) - 2 * bow + "," + (g[1] + y) / 2
                                                           : (g[0] + x) / 2 + "," + (Math.min(g[1], y) - 2 * bow)) + " " + x + "," + y;
@@ -497,7 +500,7 @@
         pop.innerHTML =
           '<button type="button" class="rmap-x" aria-label="Close">\u00d7</button>' +
           '<div class="rmap-head">' + (img ? '<img src="' + esc(/^(https?:|\/)/i.test(img) ? img : here + img) + '" alt="">' : "") +
-          '<div><span class="rmap-tag">' + p.ts.map(function (k) { return '<span style="color:' + esc(T[k].color) + '">' + esc(T[k].name) + "</span>"; }).join(" \u00b7 ") + "</span>" +
+          '<div><span class="rmap-tag">' + p.ts.map(function (k) { return '<span style="color:' + esc(themeColor(T[k].color)) + '">' + esc(T[k].name) + "</span>"; }).join(" \u00b7 ") + "</span>" +
           (u ? '<a class="rmap-t" href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(f.t) + "</a>" : '<span class="rmap-t">' + esc(f.t) + "</span>") +
           '<div class="rmap-au">' + byLine(f) + '</div><div class="rmap-ve"><em>' + esc(f.v) + "</em>" + yearOf(f) + "</div>" +
           (f.ps ? '<div class="rmap-ve">Working paper ' + esc(f.ps) + " \u2192 published " + esc(f.y) + "</div>" : "") + "</div></div>" +

@@ -86,3 +86,23 @@
   .rmap-pop img { width: 100%; height: 140px; }
   .rmap-pop .rmap-t { font-size: 16.5px; }
 }
+
+/* Follow the system appearance without changing the map's light palette. */
+@media (prefers-color-scheme: dark) {
+  .rmap {
+    --rmap-ink: #e3eaf0; --rmap-muted: #aebcc7; --rmap-title: #c9e6f4; --rmap-link: #8ed3ec;
+    --rmap-line: rgba(190, 213, 230, .18); --rmap-mat: #253440;
+    --rmap-paper: #161d26; --rmap-theme-tint: 48%;
+  }
+  .rmap-label { stroke: none; }
+  .rmap-halo, .rmap-venn .rmap-halo { fill-opacity: .15; }
+  .rmap-halo:hover, .rmap-venn .rmap-halo:hover { fill-opacity: .21; }
+  .rmap-halo.rmap-held, .rmap-venn .rmap-halo.rmap-held { fill-opacity: .26; }
+  .rmap-key .rmap-dot.rmap-hollow { background: var(--rmap-paper); }
+  .rmap-ghost circle { fill: var(--rmap-paper); }
+  .rmap-hover { stroke: var(--rmap-paper); }
+  .rmap-band { stroke: #5a6c7d; stroke-opacity: .54; }
+  .rmap-svg.rmap-dim .rmap-link.rmap-on { stroke: #a1b4c3; }
+  .rmap-pop { background: #202a35; border-color: #3a4b5a; box-shadow: 0 8px 28px rgba(0, 0, 0, .35); }
+  .rmap-pop.rmap-drag { box-shadow: 0 12px 36px rgba(0, 0, 0, .45); }
+}
