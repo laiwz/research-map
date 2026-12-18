@@ -501,7 +501,7 @@
           (u ? '<a class="rmap-t" href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(f.t) + "</a>" : '<span class="rmap-t">' + esc(f.t) + "</span>") +
           '<div class="rmap-au">' + byLine(f) + '</div><div class="rmap-ve"><em>' + esc(f.v) + "</em>" + yearOf(f) + "</div>" +
           (f.ps ? '<div class="rmap-ve">Working paper ' + esc(f.ps) + " \u2192 published " + esc(f.y) + "</div>" : "") + "</div></div>" +
-          (f.s ? '<p class="rmap-s">' + esc(f.s) + "</p>" : f.ab ? '<p class="rmap-ab">' + esc(f.ab) + "</p>" : "") +
+          (f.s ? '<p class="rmap-s">' + esc(f.s) + "</p>" : f.ab ? '<p class="rmap-ab" tabindex="0">' + esc(f.ab) + "</p>" : "") +
           (u ? '<p class="rmap-go"><a href="' + esc(u) + '" target="_blank" rel="noopener">Read the paper \u2197</a></p>' : "");
         pop.hidden = false;
         pop.querySelector(".rmap-x").addEventListener("click", function (e) { e.stopPropagation(); closePop(); });
@@ -512,7 +512,7 @@
       // next paper too, until it is closed (a finger: hold it on the card first)
       var moved = null;
       pop.addEventListener("pointerdown", function (e) {
-        if (e.pointerType === "touch" || e.button !== 0 || e.target.closest("button")) return;
+        if (e.pointerType === "touch" || e.button !== 0 || e.target.closest("button, .rmap-ab")) return;
         var x0 = e.clientX, y0 = e.clientY, l0 = pop.offsetLeft, t0 = pop.offsetTop, on = false;
         var move = function (m) {
           var dx = m.clientX - x0, dy = m.clientY - y0;
@@ -539,10 +539,10 @@
       });
       // no ghost copy of the card's picture or link when the mouse drags the card
       pop.addEventListener("dragstart", function (e) { e.preventDefault(); });
-      // a finger drags the card at once, from anywhere on it; a tap on its links still works
+      // A finger can drag the card outside the scrollable abstract.
       var grab = null;
       pop.addEventListener("touchstart", function (e) {
-        if (e.touches.length !== 1) { grab = null; return; }
+        if (e.touches.length !== 1 || e.target.closest(".rmap-ab, button")) { grab = null; return; }
         var t = e.touches[0]; grab = { x: t.clientX, y: t.clientY, l: pop.offsetLeft, t: pop.offsetTop, on: false };
       }, { passive: true });
       pop.addEventListener("touchmove", function (e) {
@@ -577,7 +577,7 @@
           top = dn + ph <= w.height || up < 0 && w.height - y >= y ? dn : up;
         }
         pop.style.left = side + "px";
-        pop.style.top = top + "px";
+        pop.style.top = Math.max(0, top) + "px";
       };
       var closePop = function () {
         var was = pinned;

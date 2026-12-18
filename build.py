@@ -658,11 +658,6 @@ def fit_width(pos, labels, halos, lo, hi, need=0):
 
 # --- output ---------------------------------------------------------------------------------------
 
-def trim(s, words=70):
-    w = plain(s).split()
-    return " ".join(w) if len(w) <= words else " ".join(w[:words]).rstrip(",;:.") + " …"
-
-
 def build(papers_path, themes_path, out_dir):
     """Build one map: out_dir/research-map.js and out_dir/index.html."""
     pdoc, tdoc, papers, themes, layout = load(papers_path, themes_path)
@@ -724,7 +719,7 @@ def build(papers_path, themes_path, out_dir):
         papers=[dict(
             t=plain(p["title"]), h=plain(p.get("handle")), a=[str(x) for x in p.get("authors") or []],
             v=plain(p.get("venue")), y=p["ylabel"], w=str(p.get("status", "published")).lower().startswith("work"),
-            u=str(p.get("url") or "").strip(), s=plain(p.get("summary")), ab=trim(p.get("abstract")), f=p.get("image") or "",
+            u=str(p.get("url") or "").strip(), s=plain(p.get("summary")), ab=plain(p.get("abstract")), f=p.get("image") or "",
             th=p["theme"], **({"ts": p["themes"]} if len(p["themes"]) > 1 else {}),
             **({"ps": p["posted"]} if p["posted"] else {})) for i, p in enumerate(papers)],
         links=E,

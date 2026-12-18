@@ -32,7 +32,7 @@ papers:
     year: 2026
     venue: "Journal of Economic Growth"
     url: https://doi.org/10.1007/s10887-025-09264-4
-    abstract: "The paper examines how changes in land rights, fiscal capacity, and civic institutions during the Taiping Rebellion shaped regional development in China long after the fighting ended."
+    abstract: "We examine the long-term regional development effects of the Taiping Rebellion (1850–1864), one of the deadliest civil wars in human history and a critical juncture in China's path toward modernity. Our analysis shows that some areas under the control of the Taiping regime experienced important institutional changes, including stronger land property rights, greater local fiscal capacity, and enhanced social capacity. We find that these areas exhibit enduring development outcomes, reflected in higher economic activity, larger fiscal revenues, stronger civic norms, and lower mortality during the Great Famine (1959–1961). The results suggest that violent conflicts have left lasting imprints on development by shaping local institutions in ways that influenced the evolution of property rights, fiscal capacity, and social cohesion, factors that could account for China's enduring regional disparities."
 
   - key: corruption-trust
     title: "Anti-Corruption and Political Trust: Evidence from China"
@@ -41,7 +41,7 @@ papers:
     year: 2025
     venue: "Journal of Economic Behavior and Organization"
     url: https://doi.org/10.1016/j.jebo.2025.107015
-    abstract: "China’s anti-corruption campaign reduced political trust on average, with larger declines among people who initially knew less about corruption. The paper studies how prior beliefs and experiences shaped those responses."
+    abstract: "How can anti-corruption efforts influence political trust in government? We investigate this question through the lens of China’s recent anti-corruption campaign, launched in 2013, which has disclosed many corruption investigations to the public for the first time. By analyzing a large individual panel dataset, we show that, on average, the campaign has reduced political trust, particularly among groups less informed about corruption before the campaign. We document strong heterogeneity in changes in political trust, possibly driven by prior political attitudes, as captured by previous unpleasant experiences with the government, pro-government indoctrination, and Confucian norms. Our results fit a model in which polarization is rationalized by different priors about the government. We also rule out several alternative explanations for our findings."
 
   - key: civil-service
     title: "China’s Anticorruption Campaign and Civil Servant Fever"
@@ -50,7 +50,7 @@ papers:
     year: 2024
     venue: "Journal of Law and Economics"
     url: https://doi.org/10.1086/727780
-    abstract: "Applications for civil service jobs fell in Chinese government departments after anti-corruption inspections. The evidence points to lower expected gains from corruption rather than a reduction in legal pay."
+    abstract: "What is the impact of anticorruption efforts on entry into bureaucratic jobs? This paper approaches the question theoretically and empirically through the lens of China's anticorruption campaign instituted in 2013. We leverage a novel data set of national civil service exams. Exploiting assignment and timing variations in anticorruption inspections of government departments, our difference-in-differences estimate shows that a department had significantly fewer applicants following an inspection. We provide evidence that the decline in bureaucratic entry has occurred since the campaign lowered the (expected) returns from bureaucratic jobs by improving the detection of corruption and constraining power that is likely to be abused. In contrast, we do not find evidence that the campaign affected legal income. Furthermore, simulation exercises suggest that after the anticorruption campaign, incoming bureaucrats may have lower ability but higher prosociality than before."
 
   - key: education-turnout
     title: "The Effect of Education on Voter Turnout in China’s Rural Elections"
@@ -59,7 +59,7 @@ papers:
     year: 2024
     venue: "Journal of Economic Behavior and Organization"
     url: https://doi.org/10.1016/j.jebo.2024.03.021
-    abstract: "More education reduced turnout in the Chinese rural elections studied here. Differences in the opportunity cost of voting may account for part of the variation in that effect across provinces."
+    abstract: "Conventional wisdom and evidence from democracies suggest that more education should increase voter turnout. This paper revisits this issue by analyzing turnout in China's rural elections. Employing an instrumental variable strategy, I find that more education reduces turnout in rural elections. I provide suggestive evidence that more educated people may face higher opportunity costs of voting, which explain about a quarter of cross-province variation in education-turnout links. I also discuss the role of other factors, including Confucian culture and election stakes."
 
   - key: strategic-divorce
     title: "Housing Market Regulations and Strategic Divorce Propensity in China"
@@ -68,7 +68,7 @@ papers:
     year: 2022
     venue: "Journal of Population Economics"
     url: https://doi.org/10.1007/s00148-021-00853-2
-    abstract: "Using search activity in 32 Chinese cities, the paper finds that housing purchase restrictions increased interest in strategic divorce. The response varied with local sex ratios and cultural norms."
+    abstract: "In China’s regulated housing markets, a married couple may choose strategically to divorce in order to purchase more houses and/or purchase with more favorable financial conditions. Our study examines the propensity for strategic divorce induced by housing market regulations in China. To overcome the difficulty of using conventional divorce data to distinguish between a “true” divorce and a strategic (or a “fake”) divorce, we design an identification strategy using data on internet searches for divorce- and marriage-related keywords in 32 Chinese major cities from 2009 through 2016. Our difference-in-differences estimates provide robust evidence that housing market regulations significantly increase the propensity for strategic divorce. Our results also show that the increase in the propensity for strategic divorce is weaker in cities with higher male–female ratios and with stronger Confucian ideologies. These findings point to the role that housing market regulations play in distorting a family’s choices, as well as to the importance for policymakers to consider unintended impacts of regulations."
 
   - key: covid-bureaucracy
     title: "Role of Professionalism in Response to the COVID-19 Pandemic: Does a Public Health or Medical Background Help?"
@@ -77,7 +77,7 @@ papers:
     year: 2022
     venue: "China Economic Review"
     url: https://doi.org/10.1016/j.chieco.2021.101733
-    abstract: "Chinese cities led by officials with public health or medical backgrounds had lower COVID-19 infection rates and implemented community closures faster, highlighting a potential role for technical expertise in crisis response."
+    abstract: "In response to the outbreak of coronavirus disease 2019 (COVID-19), there have been substantial variations in policy response and performance for disease control and prevention within and across nations. It remains unclear to what extent these variations may be explained by bureaucrats' professionalism, as measured by their educational background or work experience in public health or medicine. To investigate the effects of officials' professionalism on their response to and performance in fighting the COVID-19 pandemic, we collect information from the résumés of government and Party officials in 294 Chinese cities, and integrate this information with other data sources, including weather conditions, city characteristics, COVID-19-related policy measures, and health outcomes. We show that, on average, cities whose top officials had public health or medical backgrounds (PHMBGs) had a significantly lower infection rate than cities whose top officials lacked such backgrounds. We test the mechanisms of these effects and find that cities whose officials had a PHMBG implemented community closure more rapidly than those lacked such backgrounds. Our findings highlight the importance of professionalism in combating the pandemic."
 
   - key: migrant-integration
     title: "Migrant Integration and Social Stability"
@@ -87,7 +87,7 @@ papers:
     status: working
     venue: "Working paper"
     url: https://laiwz.github.io/assets/pdfs/unrest_draft.pdf
-    abstract: "China’s 2014 hukou reform expanded migrants’ prospects of settling in their destination cities and reduced recorded labor unrest near the eligibility cutoff. The paper examines whether the prospect of staying changed migrants’ willingness to protest."
+    abstract: "Societies around the world grapple with how to design migrant integration policies, amid concerns about these policies' impacts on social stability. This paper examines whether and how prospects of future integration can promote social stability. We analyze the effect of China's 2014 reform of its restrictive internal migration system on migrant labor unrest (e.g., strikes and protests), exploiting a discontinuity in reform eligibility. We find that by opening pathways for migrants to obtain full rights in their destinations, the reform reduced annual labor unrest by 1.419 incidents per million working-age population, equivalent to 42 percent of the control mean. We show that the reform strengthened migrants' intentions to settle in their destinations, thereby weakening their incentives to engage in labor unrest that could undermine their chances of staying due to employer or government retaliation. A novel causal mediation analysis implies that intentions to settle in destinations can explain 26--63 percent of the reform's effect on labor unrest. We find no evidence that the reform affected population growth or migrant composition, improved migrants' well-being, or prompted governments to tighten social control. Our findings highlight how prospects of future integration can themselves shape migrants' current behavior, even before material circumstances change."
 
   - key: cultural-revolution
     title: "The Intergenerational Effects of Early-Adulthood Adversity"
@@ -97,7 +97,7 @@ papers:
     status: working
     venue: "Working paper"
     url: https://laiwz.github.io/assets/pdfs/cr_draft.pdf
-    abstract: "The children of fathers exposed to more violence during China’s Cultural Revolution became less likely to work in professional occupations. The paper also examines how occupational aspirations may persist across generations."
+    abstract: "This paper studies the long-term occupational effects of China's Cultural Revolution (1966--76, CR), which involved a strong sense of dislike towards professionals. Using a difference-in-differences design, I find that individuals whose fathers experienced higher levels of violence during the CR are less inclined to pursue professional occupations. However, I do not observe a significant impact of mothers' exposure. Furthermore, there is limited evidence that the CR led to constraints hindering access to professional jobs in terms of human capital, family environment, and local economic conditions. I find patterns consistent with a model of preference transmission within families. Additionally, I provide evidence indicating that the dislike towards professional occupations may persist in the third generation, especially in the patriarchal line."
 
   - key: japan-procurement
     title: "Geopolitical Tensions, Economic Opportunities, and Political Responses: Evidence from Japan"
@@ -107,4 +107,4 @@ papers:
     status: working
     venue: "Ongoing project · Draft not yet public"
     # The author’s website lists an abstract only; there is no public draft link.
-    abstract: "U.S. procurement during the Korean War brought new orders and employment to Japan. The paper studies labor relocation and productivity and presents suggestive evidence of changes in support for parties that opposed rearmament."
+    abstract: "Geopolitical tensions may reallocate economic opportunities across countries. We study the economic and political impacts of such shifts, drawing upon the Korean War (1950--1953), one of the most intense geopolitical conflicts in recent history. We show that US military procurement in Japan during the Korean War led to employment growth, labor relocation, and increases in labor productivity in Japan. Meanwhile, we present suggestive evidence that military procurement reduced support for parties opposed to Japan's rearmament and military alliance. Our findings suggest that geopolitical tensions may generate economic opportunities for some countries and influence domestic political discourse."

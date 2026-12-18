@@ -64,7 +64,7 @@
 /* touch: a held finger scans or moves the map's dots and circles, and a finger drags the card, so no text
    selection or press menu there */
 .rmap-svg, .rmap-pop { -webkit-touch-callout: none; }
-.rmap-pop { touch-action: none; }
+.rmap-pop > :not(.rmap-ab) { touch-action: none; }
 @media (hover: none) { .rmap-svg, .rmap-pop { -webkit-user-select: none; user-select: none; } }
 .rmap-pop.rmap-drag { cursor: grabbing; user-select: none; -webkit-user-select: none; box-shadow: 0 12px 36px rgba(11, 79, 108, .24); }
 .rmap-pop .rmap-x { position: absolute; top: 6px; right: 8px; border: 0; background: none; font-size: 24px; line-height: 1; color: var(--rmap-muted); cursor: pointer; padding: 4px; }
@@ -75,7 +75,8 @@
 .rmap-pop .rmap-t { display: block; font-weight: 600; font-size: 18px; color: var(--rmap-title); line-height: 1.35; margin: 1px 0 6px; }
 .rmap-pop .rmap-au, .rmap-pop .rmap-ve { color: var(--rmap-muted); font-size: 14px; }
 .rmap-pop .rmap-s { margin: 14px 0 0; }
-.rmap-pop .rmap-ab { margin: 14px 0 0; color: var(--rmap-muted); font-size: 14px; }
+.rmap-pop .rmap-ab { margin: 14px 0 0; color: var(--rmap-muted); font-size: 14px;
+  max-height: min(45vh, 20rem); overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; }
 .rmap-pop .rmap-go { margin: 12px 0 0; font-weight: 600; }
 @media (prefers-reduced-motion: reduce) { .rmap-node circle { transition: none; } }
 /* narrow screens: a smaller card, the picture above the text */
