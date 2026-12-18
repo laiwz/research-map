@@ -13,7 +13,7 @@
 #         sets its color. See examples/overlap-themes.yaml.
 # timeline: switch (the default): Map and Timeline links swap the two views.
 #           beside: on a wide screen, the map and the timeline sit side by side.
-layout: bubbles
+layout: overlap
 timeline: switch
 
 themes:
@@ -26,6 +26,7 @@ themes:
   - name: Labor and Household Economics
     color: '#5f8a3a'
     papers: ["civil-service","strategic-divorce"]
+    also: ["migrant-integration","cultural-revolution"]
 
 # Links added where the connection is more specific than the papers’ shared vocabulary.
 add:
