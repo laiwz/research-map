@@ -30,7 +30,7 @@ themes:
 # Links added where the connection is more specific than the papers’ shared vocabulary.
 add:
   - ["corruption-trust","civil-service"]
-  - ["corruption-trust",,"civil-service","covid-bureaucracy"]
+  - ["corruption-trust","civil-service","covid-bureaucracy"]
   - ["taiping","japan-procurement","cultural-revolution"]
 
 ignore_words: [china, chinese, evidence, effects, study, find, paper]
