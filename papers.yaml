@@ -26,7 +26,7 @@ papers:
 
   - key: taiping
     title: "Property Rights, Fiscal Capacity, and Social Capacity: The Lasting Impact of the Taiping Rebellion"
-    handle: "The Lasting Impact of the Taiping Rebellion"
+    handle: "The Long-Term Impact of Civil War on Development"
     authors: ["Weizheng Lai","Lixin Colin Xu","Li Yang"]
     year: 2026
     venue: "Journal of Economic Growth"
@@ -44,7 +44,7 @@ papers:
 
   - key: civil-service
     title: "China’s Anticorruption Campaign and Civil Servant Fever"
-    handle: "Anticorruption and Civil Service Fever"
+    handle: "Anticorruption and Bureaucratic Selection"
     authors: ["Weizheng Lai","Xun Li"]
     year: 2024
     venue: "Journal of Law and Economics"
@@ -62,7 +62,7 @@ papers:
 
   - key: strategic-divorce
     title: "Housing Market Regulations and Strategic Divorce Propensity in China"
-    handle: "Housing Market Regulations and Strategic Divorce"
+    handle: "Housing Market Regulations and Divorce Decisions"
     authors: ["James Alm","Weizheng Lai","Xun Li"]
     year: 2022
     venue: "Journal of Population Economics"
@@ -71,7 +71,7 @@ papers:
 
   - key: covid-bureaucracy
     title: "Role of Professionalism in Response to the COVID-19 Pandemic: Does a Public Health or Medical Background Help?"
-    handle: "Public Health Expertise and COVID-19"
+    handle: "Professionalism in Times of Crisis"
     authors: ["Xun Li","Weizheng Lai","Qianqian Wan","Xi Chen"]
     year: 2022
     venue: "China Economic Review"
@@ -84,26 +84,26 @@ papers:
     authors: ["Weizheng Lai","Yu Qiu"]
     year: 2026
     status: working
-    venue: "Working paper"
+    venue: "Working Paper"
     url: https://laiwz.github.io/assets/pdfs/unrest_draft.pdf
     abstract: "Societies around the world grapple with how to design migrant integration policies, amid concerns about these policies' impacts on social stability. This paper examines whether and how prospects of future integration can promote social stability. We analyze the effect of China's 2014 reform of its restrictive internal migration system on migrant labor unrest (e.g., strikes and protests), exploiting a discontinuity in reform eligibility. We find that by opening pathways for migrants to obtain full rights in their destinations, the reform reduced annual labor unrest by 1.419 incidents per million working-age population, equivalent to 42 percent of the control mean. We show that the reform strengthened migrants' intentions to settle in their destinations, thereby weakening their incentives to engage in labor unrest that could undermine their chances of staying due to employer or government retaliation. A novel causal mediation analysis implies that intentions to settle in destinations can explain 26--63 percent of the reform's effect on labor unrest. We find no evidence that the reform affected population growth or migrant composition, improved migrants' well-being, or prompted governments to tighten social control. Our findings highlight how prospects of future integration can themselves shape migrants' current behavior, even before material circumstances change."
 
   - key: cultural-revolution
     title: "The Intergenerational Effects of Early-Adulthood Adversity"
-    handle: "The Intergenerational Effects of Early-Adulthood Adversity"
+    handle: "How did adversity mold preferences across generations?"
     authors: ["Weizheng Lai"]
     year: 2026
     status: working
-    venue: "Working paper"
+    venue: "Working Paper"
     url: https://laiwz.github.io/assets/pdfs/cr_draft.pdf
     abstract: "This paper studies the long-term occupational effects of China's Cultural Revolution (1966--76, CR), which involved a strong sense of dislike towards professionals. Using a difference-in-differences design, I find that individuals whose fathers experienced higher levels of violence during the CR are less inclined to pursue professional occupations. However, I do not observe a significant impact of mothers' exposure. Furthermore, there is limited evidence that the CR led to constraints hindering access to professional jobs in terms of human capital, family environment, and local economic conditions. I find patterns consistent with a model of preference transmission within families. Additionally, I provide evidence indicating that the dislike towards professional occupations may persist in the third generation, especially in the patriarchal line."
 
   - key: japan-procurement
     title: "Geopolitical Tensions, Economic Opportunities, and Political Responses: Evidence from Japan"
-    handle: "Howe did the Korean War affect Japan?"
+    handle: "Howe did the Korean War impact Japan?"
     authors: ["Weizheng Lai","Yu Qiu"]
     year: "In progress"
     status: working
-    venue: "Working paper"
+    venue: "Working Paper"
     # The author’s website lists an abstract only; there is no public draft link.
     abstract: "Geopolitical tensions may reallocate economic opportunities across countries. We study the economic and political impacts of such shifts, drawing upon the Korean War (1950--1953), one of the most intense geopolitical conflicts in recent history. We show that US military procurement in Japan during the Korean War led to employment growth, labor relocation, and increases in labor productivity in Japan. Meanwhile, we present suggestive evidence that military procurement reduced support for parties opposed to Japan's rearmament and military alliance. Our findings suggest that geopolitical tensions may generate economic opportunities for some countries and influence domestic political discourse."
