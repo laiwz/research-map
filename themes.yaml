@@ -22,15 +22,15 @@ themes:
     papers: ["corruption-trust","education-turnout","migrant-integration"]
   - name: Political Economy of Development
     color: '#c2563f'
-    papers: ["taiping","covid-bureaucracy","japan-procurement","cultural-revolution"]
+    papers: ["taiping","covid-bureaucracy","japan-procurement"]
   - name: Labor and Household Economics
     color: '#5f8a3a'
-    papers: ["civil-service","strategic-divorce"]
+    papers: ["civil-service","strategic-divorce","cultural-revolution"]
 
 # Links added where the connection is more specific than the papers’ shared vocabulary.
 add:
-  - ["corruption-trust","civil-service","Two effects of China’s anticorruption campaign: public trust and applications for government jobs."]
-  - ["corruption-trust","covid-bureaucracy","Two dimensions of government performance in China: public trust and the effectiveness of the pandemic response."]
-  - ["civil-service","covid-bureaucracy","Who enters government and how officials’ professional expertise shapes the pandemic response."]
+  - ["corruption-trust","civil-service"]
+  - ["corruption-trust",,"civil-service","covid-bureaucracy"]
+  - ["taiping","japan-procurement","cultural-revolution"]
 
 ignore_words: [china, chinese, evidence, effects, study, find, paper]
