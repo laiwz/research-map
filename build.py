@@ -18,6 +18,7 @@ overlapping circles, so a paper can sit in two themes at once), and with timelin
 the map and a compact timeline side by side.
 """
 import argparse
+import hashlib
 import json
 import math
 import random
@@ -730,12 +731,16 @@ def build(papers_path, themes_path, out_dir):
     js = js.replace('/*CSS*/""', json.dumps(css, ensure_ascii=True), 1)
     js = "// research-map " + VERSION + ", https://github.com/xuyiqing/research-map\n" + js
     (out / "research-map.js").write_text(js, encoding="utf-8")
+    # Keep the embeddable filename stable, but have the page load a fresh URL whenever the map changes.
+    asset = "research-map-" + hashlib.sha256(js.encode("utf-8")).hexdigest()[:12] + ".js"
+    (out / asset).write_text(js, encoding="utf-8")
     page = (HERE / "src" / "page.html").read_text(encoding="utf-8")
     esc = lambda s: str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
     bold = lambda s: re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)  # **word** in the intro
     title = pdoc.get("title") or (f"{pdoc['name']}: research map" if pdoc.get("name") else "Research map")
     page = (page.replace("{{title}}", esc(title))
                 .replace("{{intro}}", f"<p class=\"intro\">{bold(esc(pdoc['intro']))}</p>" if pdoc.get("intro") else ""))
+    page = page.replace('src="research-map.js"', f'src="{asset}"', 1)
     (out / "index.html").write_text(page, encoding="utf-8")
     for src, rel in images:
         dst = out / rel
@@ -773,7 +778,7 @@ def demo(out):
         f'<div data-research-map></div></div>\n' for k, _, _, _, note in DEMOS) + "".join(
         f'<script src="{sub + "/" if sub else ""}research-map.js"></script>\n' for _, _, _, sub, _ in DEMOS) + TABS_JS)
     page = (out / "index.html").read_text(encoding="utf-8")
-    page = page.replace('<script src="research-map.js"></script>\n', tabs, 1).replace("</style>", TABS_CSS + "</style>", 1)
+    page = re.sub(r'<script src="research-map-[0-9a-f]{12}\.js"></script>\n', lambda _: tabs, page, count=1).replace("</style>", TABS_CSS + "</style>", 1)
     (out / "index.html").write_text(page, encoding="utf-8")
     print(f"demo page with {len(DEMOS)} tabs -> {out / 'index.html'}")
 
