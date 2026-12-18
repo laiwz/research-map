@@ -26,7 +26,7 @@ papers:
 
   - key: taiping
     title: "Property Rights, Fiscal Capacity, and Social Capacity: The Lasting Impact of the Taiping Rebellion"
-    handle: "The Taiping Rebellion’s Institutional Legacy"
+    handle: "The Lasting Impact of the Taiping Rebellion"
     authors: ["Weizheng Lai","Lixin Colin Xu","Li Yang"]
     year: 2026
     venue: "Journal of Economic Growth"
@@ -44,7 +44,7 @@ papers:
 
   - key: civil-service
     title: "China’s Anticorruption Campaign and Civil Servant Fever"
-    handle: "Anticorruption and Civil Service Entry"
+    handle: "Anticorruption and Civil Service Fever"
     authors: ["Weizheng Lai","Xun Li"]
     year: 2024
     venue: "Journal of Law and Economics"
@@ -53,7 +53,7 @@ papers:
 
   - key: education-turnout
     title: "The Effect of Education on Voter Turnout in China’s Rural Elections"
-    handle: "Education and Rural Voter Turnout"
+    handle: "Education and Voter Turnout"
     authors: ["Weizheng Lai"]
     year: 2024
     venue: "Journal of Economic Behavior and Organization"
@@ -62,7 +62,7 @@ papers:
 
   - key: strategic-divorce
     title: "Housing Market Regulations and Strategic Divorce Propensity in China"
-    handle: "Housing Rules and Strategic Divorce"
+    handle: "Housing Market Regulations and Strategic Divorce"
     authors: ["James Alm","Weizheng Lai","Xun Li"]
     year: 2022
     venue: "Journal of Population Economics"
@@ -80,7 +80,7 @@ papers:
 
   - key: migrant-integration
     title: "Migrant Integration and Social Stability"
-    handle: "Migrant Integration and Labor Unrest"
+    handle: "Migrant Integration and Social Stability"
     authors: ["Weizheng Lai","Yu Qiu"]
     year: 2026
     status: working
@@ -90,7 +90,7 @@ papers:
 
   - key: cultural-revolution
     title: "The Intergenerational Effects of Early-Adulthood Adversity"
-    handle: "Adversity and Occupational Choice"
+    handle: "The Intergenerational Effects of Early-Adulthood Adversity"
     authors: ["Weizheng Lai"]
     year: 2026
     status: working
@@ -100,10 +100,10 @@ papers:
 
   - key: japan-procurement
     title: "Geopolitical Tensions, Economic Opportunities, and Political Responses: Evidence from Japan"
-    handle: "Korean War Procurement in Japan"
+    handle: "US Procurement in Japan During the Korean War"
     authors: ["Weizheng Lai","Yu Qiu"]
     year: "In progress"
     status: working
-    venue: "Ongoing project · Draft not yet public"
+    venue: "Working paper"
     # The author’s website lists an abstract only; there is no public draft link.
     abstract: "Geopolitical tensions may reallocate economic opportunities across countries. We study the economic and political impacts of such shifts, drawing upon the Korean War (1950--1953), one of the most intense geopolitical conflicts in recent history. We show that US military procurement in Japan during the Korean War led to employment growth, labor relocation, and increases in labor productivity in Japan. Meanwhile, we present suggestive evidence that military procurement reduced support for parties opposed to Japan's rearmament and military alliance. Our findings suggest that geopolitical tensions may generate economic opportunities for some countries and influence domestic political discourse."
