@@ -17,18 +17,15 @@ layout: bubbles
 timeline: switch
 
 themes:
-  - name: Governance and Public Institutions
+  - name: Political Behavior and Preferences
     color: '#0b4f6c'
-    papers: ["corruption-trust","civil-service","covid-bureaucracy"]
-  - name: Labor and Mobility
-    color: '#5f8a3a'
-    papers: ["migrant-integration","japan-procurement"]
-  - name: Economic History
+    papers: ["corruption-trust","education-turnout"]
+  - name: Political Economy of Development
     color: '#c2563f'
-    papers: ["taiping","cultural-revolution"]
-  - name: Household and Political Choices
-    color: '#5a5ea8'
-    papers: ["education-turnout","strategic-divorce"]
+    papers: ["taiping","covid-bureaucracy","japan-procurement"]
+  - name: Labor and Household Economics
+    color: '#5f8a3a'
+    papers: ["civil-service","strategic-divorce","migrant-integration","cultural-revolution"]
 
 # Links added where the connection is more specific than the papers’ shared vocabulary.
 add:
