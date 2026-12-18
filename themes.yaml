@@ -17,28 +17,25 @@ layout: bubbles
 timeline: switch
 
 themes:
-  - name: Survey methods
+  - name: Governance and Public Institutions
     color: '#0b4f6c'
-    papers: [placeholder2026satisficing, placeholder2025weighting, placeholder2024nonresponse, placeholder2023list,
-             placeholder2021mode, placeholder2019attention, placeholder2017panel, placeholder2015social]
-  - name: Elections and turnout
+    papers: ["corruption-trust","civil-service","covid-bureaucracy"]
+  - name: Labor and Mobility
     color: '#5f8a3a'
-    papers: [placeholder2026mail, placeholder2025registration, placeholder2024polling, placeholder2022validated,
-             placeholder2020wait, placeholder2018reminders, placeholder2016local]
-  - name: Climate opinion
+    papers: ["migrant-integration","japan-procurement"]
+  - name: Economic History
     color: '#c2563f'
-    papers: [placeholder2026heat, placeholder2025carbon, placeholder2024weather, placeholder2023trust, placeholder2021local,
-             placeholder2019measuring]
+    papers: ["taiping","cultural-revolution"]
+  - name: Household and Political Choices
+    color: '#5a5ea8'
+    papers: ["education-turnout","strategic-divorce"]
 
-# Links come from the words papers share. Fix them by hand where the words mislead (all optional).
-#
-# cut: links to leave out, because two papers share words but not a topic
-cut:
-  - [placeholder2018reminders, placeholder2021local]      # both say "local", nothing more
-
-# add: links to add, because two papers belong together though their words differ: [paper, paper, why]
+# Links added where the connection is more specific than the papers’ shared vocabulary.
 add:
-  - [placeholder2017panel, placeholder2022validated, measuring turnout in surveys]
+  - ["corruption-trust","civil-service","Two consequences of China’s anti-corruption campaign: public trust and entry into government jobs"]
+  - ["civil-service","covid-bureaucracy","Who enters government and how officials’ expertise shapes public policy"]
+  - ["cultural-revolution","education-turnout","How education and early-life conditions influence occupational and political choices"]
+  - ["taiping","japan-procurement","How historical conflicts reshaped local economies through different channels"]
+  - ["migrant-integration","japan-procurement","How policy and demand shocks affect worker mobility and collective outcomes"]
 
-# ignore_words: words so common in your field that they say nothing about topic
-ignore_words: [survey, surveys, respondents, effects, people]
+ignore_words: [china, chinese, evidence, effects, study, find, paper]

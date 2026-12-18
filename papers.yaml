@@ -19,271 +19,92 @@
 #   abstract  the abstract; its words decide which papers are linked
 #   image     optional: a picture for the card, e.g. images/placeholder2024nonresponse.png
 
-name: Alex Placeholder
-title: "Fictional example: Alex Placeholder's research map"
-intro: "A **MADE-UP** scholar with **MADE-UP** papers, coauthors and journals, to show what the map looks like."
+name: Weizheng Lai
+title: Weizheng Lai’s research map
+intro: "How institutions, public policy, and historical shocks shape work, political behavior, and development."
 
 papers:
 
-  # --- Survey methods ---------------------------------------------------------------------------
-
-  - key: placeholder2026satisficing
-    title: "Speeders and Straightliners: Detecting Satisficing in Online Panels"
-    handle: Detecting Satisficing in Online Panels
-    authors: [Alex Placeholder, A. Coauthor]
+  - key: taiping
+    title: "Property Rights, Fiscal Capacity, and Social Capacity: The Lasting Impact of the Taiping Rebellion"
+    handle: "The Taiping Rebellion’s Institutional Legacy"
+    authors: ["Weizheng Lai","Lixin Colin Xu","Li Yang"]
     year: 2026
-    status: working
-    venue: Working paper (fictional)
-    url: https://example.org/placeholder2026satisficing
-    abstract: >
-      Respondents in online panels often answer quickly and pick the same option down a grid. We
-      compare six ways to flag such satisficing respondents using response times, grid patterns and
-      attention checks across four online panels. Simple response-time cutoffs flag many careful
-      respondents, while a combined score recovers known low-effort answers best. Dropping flagged
-      respondents changes few substantive estimates but shrinks their variance.
+    venue: "Journal of Economic Growth"
+    url: https://doi.org/10.1007/s10887-025-09264-4
+    abstract: "The paper examines how changes in land rights, fiscal capacity, and civic institutions during the Taiping Rebellion shaped regional development in China long after the fighting ended."
 
-  - key: placeholder2025weighting
-    title: Weighting Online Panels to Election Benchmarks
-    authors: [Alex Placeholder, B. Coauthor]
+  - key: corruption-trust
+    title: "Anti-Corruption and Political Trust: Evidence from China"
+    handle: "Anti-Corruption and Political Trust"
+    authors: ["Ming Fang","Weizheng Lai","Congling Xia"]
     year: 2025
-    posted: 2022
-    venue: Fictional Methods Review
-    url: https://example.org/placeholder2025weighting
-    abstract: >
-      Online panels are cheap but their respondents differ from the population. We test whether
-      weighting online panels on past vote and turnout, in addition to demographics, brings survey
-      estimates closer to official election results. Weighting on past vote removes about half of the
-      remaining error in vote-share estimates, but it does little for questions unrelated to politics.
+    venue: "Journal of Economic Behavior and Organization"
+    url: https://doi.org/10.1016/j.jebo.2025.107015
+    abstract: "China’s anti-corruption campaign reduced political trust on average, with larger declines among people who initially knew less about corruption. The paper studies how prior beliefs and experiences shaped those responses."
 
-  - key: placeholder2024nonresponse
-    title: "Who Answers? Nonresponse Bias in Telephone and Online Surveys"
-    handle: Nonresponse Bias in Phone and Online Surveys
-    authors: [Alex Placeholder, C. Coauthor, D. Coauthor]
+  - key: civil-service
+    title: "China’s Anticorruption Campaign and Civil Servant Fever"
+    handle: "Anticorruption and Civil Service Entry"
+    authors: ["Weizheng Lai","Xun Li"]
     year: 2024
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2024nonresponse
-    abstract: >
-      Falling response rates raise the worry that people who answer surveys differ from those who do
-      not. Linking a telephone survey and an online survey to a voter file, we measure nonresponse bias
-      directly. Respondents in both modes are more likely to have voted and to be interested in
-      politics; weighting on demographics removes little of this nonresponse bias.
+    venue: "Journal of Law and Economics"
+    url: https://doi.org/10.1086/727780
+    abstract: "Applications for civil service jobs fell in Chinese government departments after anti-corruption inspections. The evidence points to lower expected gains from corruption rather than a reduction in legal pay."
 
-  - key: placeholder2023list
-    title: "Asking About Sensitive Topics: A Validation Study of List Experiments"
-    authors: [Alex Placeholder, E. Coauthor]
-    year: 2023
-    posted: 2020
-    venue: Fictional Methods Review
-    url: https://example.org/placeholder2023list
-    abstract: >
-      List experiments let respondents report sensitive behavior without revealing their own answer.
-      We validate list experiments against official records of a sensitive behavior and find that they
-      reduce underreporting but add noise. We give guidance on design: the number of control items,
-      their correlation, and the sample size needed for useful estimates.
-
-  - key: placeholder2021mode
-    title: Mode Effects in Mixed-Mode Surveys
-    authors: [C. Coauthor, Alex Placeholder]
-    year: 2021
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2021mode
-    abstract: >
-      Many surveys now combine telephone, online and mail modes. Randomly assigning respondents to
-      modes, we separate mode effects on answers from differences in who responds in each mode. Mode
-      effects are large for sensitive questions and small for factual ones; online respondents give
-      fewer socially desirable answers.
-
-  - key: placeholder2019attention
-    title: Attention Checks and Data Quality in Online Surveys
-    authors: [Alex Placeholder]
-    year: 2019
-    venue: Fictional Methods Review
-    url: https://example.org/placeholder2019attention
-    abstract: >
-      Attention checks are a common screen for careless respondents in online surveys. In three
-      experiments, failing an attention check predicts lower data quality, but excluding those who fail
-      changes the sample in ways that bias estimates. We recommend reporting results with and without
-      the exclusion rather than dropping respondents by default.
-
-  - key: placeholder2017panel
-    title: Panel Conditioning in Long-Running Political Surveys
-    authors: [Alex Placeholder, F. Coauthor]
-    year: 2017
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2017panel
-    abstract: >
-      Answering the same political questions repeatedly may change how panel members think and act.
-      Comparing fresh respondents with long-time members of a political panel, we find that panel
-      conditioning raises reported interest in politics and reported turnout, but not opinions on
-      policy questions.
-
-  - key: placeholder2015social
-    title: Social Desirability and Self-Reported Political Behavior
-    authors: [Alex Placeholder]
-    year: 2015
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2015social
-    abstract: >
-      People overstate behavior they see as good citizenship. Using a question wording experiment, we
-      show that face-saving response options reduce reported turnout, reported donations and reported
-      attendance at political meetings, consistent with social desirability bias in self-reports.
-
-  # --- Elections and turnout ---------------------------------------------------------------------
-
-  - key: placeholder2026mail
-    title: Mail Voting and the Turnout of Young Voters
-    authors: [Alex Placeholder, G. Coauthor]
-    year: 2026
-    status: working
-    venue: Working paper (fictional)
-    url: https://example.org/placeholder2026mail
-    abstract: >
-      Several states moved to sending every registered voter a mail ballot. Using the staggered
-      adoption of all-mail elections across counties and individual records from the voter file, we
-      estimate effects on turnout by age. Mail voting raises the turnout of young voters most, by about
-      four points, and the effect grows in later elections.
-
-  - key: placeholder2025registration
-    title: "Automatic Voter Registration: Who Joins the Rolls and Who Votes"
-    handle: Automatic Voter Registration
-    authors: [G. Coauthor, Alex Placeholder, H. Coauthor]
-    year: forthcoming
-    venue: Review of Fictional Elections
-    url: https://example.org/placeholder2025registration
-    abstract: >
-      Automatic voter registration adds people to the voter rolls when they visit a state agency. We
-      follow new registrants in the voter file and find that automatic registration adds many people
-      who would not have registered, but few of them vote in the next election. Turnout gains are
-      concentrated among young and recently moved residents.
-
-  - key: placeholder2024polling
-    title: Polling Place Closures and Turnout
-    authors: [Alex Placeholder, H. Coauthor]
+  - key: education-turnout
+    title: "The Effect of Education on Voter Turnout in China’s Rural Elections"
+    handle: "Education and Rural Voter Turnout"
+    authors: ["Weizheng Lai"]
     year: 2024
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2024polling
-    abstract: >
-      Counties closed polling places after rules for oversight changed. Comparing voters whose polling
-      place closed with neighbors whose polling place stayed open, we find that a closure lowers
-      election day turnout by two points; mail voting makes up only part of the drop. Effects are
-      largest where the new polling place is far away.
+    venue: "Journal of Economic Behavior and Organization"
+    url: https://doi.org/10.1016/j.jebo.2024.03.021
+    abstract: "More education reduced turnout in the Chinese rural elections studied here. Differences in the opportunity cost of voting may account for part of the variation in that effect across provinces."
 
-  - key: placeholder2022validated
-    title: "Overreporting Turnout: Evidence from Validated Vote in Surveys"
-    authors: [Alex Placeholder, D. Coauthor]
+  - key: strategic-divorce
+    title: "Housing Market Regulations and Strategic Divorce Propensity in China"
+    handle: "Housing Rules and Strategic Divorce"
+    authors: ["James Alm","Weizheng Lai","Xun Li"]
     year: 2022
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2022validated
-    abstract: >
-      Surveys report turnout well above official figures. Matching respondents from three surveys to
-      the voter file, we separate overreporting from the higher turnout of people who take surveys.
-      Overreporting is most common among educated and politically interested respondents, so
-      self-reported turnout overstates the gap in turnout between groups.
+    venue: "Journal of Population Economics"
+    url: https://doi.org/10.1007/s00148-021-00853-2
+    abstract: "Using search activity in 32 Chinese cities, the paper finds that housing purchase restrictions increased interest in strategic divorce. The response varied with local sex ratios and cultural norms."
 
-  - key: placeholder2020wait
-    title: Waiting Times at the Polls
-    authors: [H. Coauthor, Alex Placeholder]
-    year: 2020
-    venue: Review of Fictional Elections
-    url: https://example.org/placeholder2020wait
-    abstract: >
-      Long lines on election day may keep people from voting. Using smartphone location data from
-      polling places, we measure waiting times nationwide. Voters in poorer neighborhoods wait longer;
-      a long wait in one election lowers the chance a voter turns out in the next election.
+  - key: covid-bureaucracy
+    title: "Role of Professionalism in Response to the COVID-19 Pandemic: Does a Public Health or Medical Background Help?"
+    handle: "Public Health Expertise and COVID-19"
+    authors: ["Xun Li","Weizheng Lai","Qianqian Wan","Xi Chen"]
+    year: 2022
+    venue: "China Economic Review"
+    url: https://doi.org/10.1016/j.chieco.2021.101733
+    abstract: "Chinese cities led by officials with public health or medical backgrounds had lower COVID-19 infection rates and implemented community closures faster, highlighting a potential role for technical expertise in crisis response."
 
-  - key: placeholder2018reminders
-    title: Do Text Message Reminders Raise Turnout?
-    authors: [Alex Placeholder, J. Coauthor]
-    year: 2018
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2018reminders
-    abstract: >
-      In a field experiment with half a million registered voters, we sent text message reminders
-      before a local election. Reminders raised turnout by less than one point overall, and more for
-      voters who had voted in the last local election. Reminders that named the polling place worked
-      best.
-
-  - key: placeholder2016local
-    title: Turnout in Local Elections
-    authors: [Alex Placeholder]
-    year: 2016
-    venue: Review of Fictional Elections
-    url: https://example.org/placeholder2016local
-    abstract: >
-      Turnout in local elections is often below a quarter of registered voters. Using election
-      results from two thousand cities, we show that holding local elections on the same day as
-      national elections doubles turnout and makes local voters look more like the city's residents.
-
-  # --- Climate opinion -----------------------------------------------------------------------------
-
-  - key: placeholder2026heat
-    title: Heat Waves and Climate Change Concern
-    authors: [Alex Placeholder, I. Coauthor]
+  - key: migrant-integration
+    title: "Migrant Integration and Social Stability"
+    handle: "Migrant Integration and Labor Unrest"
+    authors: ["Weizheng Lai","Yu Qiu"]
     year: 2026
     status: working
-    venue: Working paper (fictional)
-    url: https://example.org/placeholder2026heat
-    abstract: >
-      Do people worry more about climate change after a local heat wave? Linking daily temperature
-      records to a large rolling survey, we find that concern about climate change rises after
-      unusually hot weeks and fades within a month. The rise is similar across party lines.
+    venue: "Working paper"
+    url: https://laiwz.github.io/assets/pdfs/unrest_draft.pdf
+    abstract: "China’s 2014 hukou reform expanded migrants’ prospects of settling in their destination cities and reduced recorded labor unrest near the eligibility cutoff. The paper examines whether the prospect of staying changed migrants’ willingness to protest."
 
-  - key: placeholder2025carbon
-    title: Framing a Carbon Tax
-    authors: [I. Coauthor, Alex Placeholder]
-    year: 2025
+  - key: cultural-revolution
+    title: "The Intergenerational Effects of Early-Adulthood Adversity"
+    handle: "Adversity and Occupational Choice"
+    authors: ["Weizheng Lai"]
+    year: 2026
     status: working
-    venue: Working paper (fictional)
-    url: https://example.org/placeholder2025carbon
-    abstract: >
-      Support for a carbon tax depends on how it is described. In a survey experiment in four
-      countries, telling respondents that revenue is returned as a dividend raises support for a carbon
-      tax by ten points; mentioning climate change in the framing has little effect once the dividend
-      is described.
+    venue: "Working paper"
+    url: https://laiwz.github.io/assets/pdfs/cr_draft.pdf
+    abstract: "The children of fathers exposed to more violence during China’s Cultural Revolution became less likely to work in professional occupations. The paper also examines how occupational aspirations may persist across generations."
 
-  - key: placeholder2024weather
-    title: Extreme Weather and Vote Choice
-    authors: [Alex Placeholder, I. Coauthor, F. Coauthor]
-    year: 2024
-    posted: 2022
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2024weather
-    abstract: >
-      Floods and wildfires may change how people vote. Comparing election results in counties hit by
-      extreme weather with similar counties nearby, we find small gains for green parties after a
-      disaster and a drop in turnout where damage was severe. Effects fade by the following election.
-
-  - key: placeholder2023trust
-    title: Trust in Scientists and Climate Policy Support
-    authors: [E. Coauthor, Alex Placeholder]
-    year: 2023
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2023trust
-    abstract: >
-      People who trust scientists support climate policy more. Using panel survey data, we show that
-      changes in trust in scientists predict later changes in support for climate policy, but not the
-      reverse. A survey experiment confirms that endorsements by scientists raise support among those
-      who trust scientists.
-
-  - key: placeholder2021local
-    title: Local Opposition to Wind Farms
-    authors: [Alex Placeholder, J. Coauthor]
-    year: 2021
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2021local
-    abstract: >
-      Most people support renewable energy but some oppose projects near their homes. Surveying
-      residents before and after wind farms were built, we find that local opposition falls once the
-      wind farms operate, especially where residents share in the revenue.
-
-  - key: placeholder2019measuring
-    title: Measuring Climate Change Attitudes in Surveys
-    authors: [Alex Placeholder, C. Coauthor]
-    year: 2019
-    venue: Fictional Methods Review
-    url: https://example.org/placeholder2019measuring
-    abstract: >
-      Survey questions about climate change differ widely in wording, which makes estimates hard to
-      compare. In a large question wording experiment, we show that measured concern about climate
-      change moves by up to twenty points with wording, and we propose a short battery of questions
-      that gives stable estimates across survey modes.
+  - key: japan-procurement
+    title: "Geopolitical Tensions, Economic Opportunities, and Political Responses: Evidence from Japan"
+    handle: "Korean War Procurement in Japan"
+    authors: ["Weizheng Lai","Yu Qiu"]
+    year: "In progress"
+    status: working
+    venue: "Ongoing project · Draft not yet public"
+    # The author’s website lists an abstract only; there is no public draft link.
+    abstract: "U.S. procurement during the Korean War brought new orders and employment to Japan. The paper studies labor relocation and productivity and presents suggestive evidence of changes in support for parties that opposed rearmament."
